@@ -3,6 +3,8 @@ The following steps will provide you with an Alces Clusterware SGE cluster compl
 
 **Prerequisites**
 * An AWS account/user with permissions to create additional IAM users
+* AWS key pair
+* Appropriate IAM permissions
 
 The following CloudFormation stack file is used in both deployment methods, download the below stack file to your workstation: 
 
