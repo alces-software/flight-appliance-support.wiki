@@ -33,7 +33,11 @@ https://raw.githubusercontent.com/alces-software/clusterware-deployment-methods/
 `InstanceType` | Select the instance type for the Clusterware master node
 `NetworkCIDR` | Enter the IP address range of your workstation IP to limit access to the environment - leave default if unknown
 
-Click `Next`, and `Next` again to begin creating your stack. Once complete - the `Outputs` tab will display the cluster login nodes public IP address. 
+Click `Next` - this will take you to the confirmation screen, check the `IAM creation` box: 
+
+
+
+Then click `Next` again to begin creating your stack. Once complete - the `Outputs` tab will display the cluster login nodes public IP address. 
 
 ##Deploying via AWS CLI tools
 1. Obtain the AWS CLI tools: http://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-set-up.html
