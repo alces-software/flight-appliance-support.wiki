@@ -35,7 +35,7 @@ https://raw.githubusercontent.com/alces-software/clusterware-deployment-methods/
 
 Click `Next` - this will take you to the confirmation screen, check the `IAM creation` box: 
 
-
+[[images/AWS-IAM.png]]
 
 Then click `Next` again to begin creating your stack. Once complete - the `Outputs` tab will display the cluster login nodes public IP address. 
 
