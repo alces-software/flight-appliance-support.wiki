@@ -9,7 +9,7 @@ The following steps will provide you with an Alces Clusterware SGE cluster compl
 The following CloudFormation stack file is used in both deployment methods, download the below stack file to your workstation: 
 
 ```
-https://raw.githubusercontent.com/alces-software/clusterware-deployment-methods/master/aws-cloudformation/5-node.json
+https://raw.githubusercontent.com/alces-software/clusterware-deployment-methods/1.0/aws-cloudformation/5-node.json
 ```
 
 ##Deploying via AWS web interface
