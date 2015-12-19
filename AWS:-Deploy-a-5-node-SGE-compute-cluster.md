@@ -63,3 +63,6 @@ aws cloudformation create-stack \
       ParameterKey=ClusterwareDepots,ParameterValue="chemistry" \
       ParameterKey=NetworkCIDR,ParameterValue="0.0.0.0/0"
 ```
+
+#Troubleshooting
+* *v1.0 template* - Upon stack deletion, VPC's can get stuck. If this occurs, navigate to the VPC console, and manually delete the VPCto resume stack deletion.
