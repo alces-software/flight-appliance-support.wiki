@@ -60,3 +60,9 @@ The following steps will provide you with an Alces ClusterWare Base networking e
 2. Select your master node stack
 3. Select the output tag to locate the master node public IP address
 4. SSH to the public IP address as either the user/key specified in the cloudformation template or for admin access use the 'centos' user and your AWS key.
+
+##Destroying your environment
+1. Navigate to the CloudFormation console
+2. Select your Compute node stacks first and choose to `Delete Stack`
+3. Once all your compute stacks are destroyed, choose to delete the Master Stacks
+4. When Master Stacks are destroyed, you can delete your base ClusterWare Stack.
