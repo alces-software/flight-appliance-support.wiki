@@ -56,4 +56,7 @@ The following steps will provide you with an Alces ClusterWare Base networking e
 12. Click `Next` again to begin creating your stack. Once complete login to you environment.
 
 ##Access your environment
-1. 
+1. Navigate to the CloudFormation console
+2. Select your master node stack
+3. Select the output tag to locate the master node public IP address
+4. SSH to the public IP address as either the user/key specified in the cloudformation template or for admin access use the 'centos' user and your AWS key.
