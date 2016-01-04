@@ -1,68 +1,43 @@
 #Deploy an Alces Clusterware research environment using AWS CloudFormation
-The following steps will provide you with an Alces Clusterware SGE cluster complete with Gridware applications and all required AWS networking services. The cluster is comprised of a single user accessible login node and 5 compute nodes, with customisable instance types.
+The following steps will provide you with an Alces Clusterware SGE cluster complete with Gridware applications and all required AWS networking services. The cluster is comprised of a single user accessible login node and SGE compute nodes, with customisable instance types.
 
 **Prerequisites**
 * An AWS account/user with permissions to create additional IAM users
-* AWS key pair
-* Appropriate IAM permissions
-
-The following CloudFormation stack file is used in both deployment methods, download the below stack file to your workstation: 
-
-```
-https://raw.githubusercontent.com/alces-software/clusterware-deployment-methods/1.0/aws-cloudformation/5-node.json
-```
+* EU-IRELAND region selected
+* AWS key pair previously uploaded
+* Appropriate IAM permissions (primary user preferable)
 
 ##Deploying via AWS web interface
 1. Navigate to the CloudFormation console
 2. Click `Create Stack`
-3. Select `Upload a template to Amazon S3` and choose the previously saved `.json` file
+3. In the `Specify an Amazon S3 template URL` box, enter: `https://s3-eu-west-1.amazonaws.com/clusterware/cloudformation/1.1/clusterware-sge.json`
 4. Click `Next`
-5. Edit the below configurable variables:
-
-**Setting** | **Description**
---- | ---
-`Stack name` | Enter a stack name - this is a unique name to identity the resource creation within your AWS account
-`AdminKey` | Select the AWS key appropriate to the administrator user - used for sudo access on the cluster
-`ClusterName` | Select the name for your cluster
-`ClusterUser` | Select a username for the cluster user - e.g. `fredflinstone`
-`ClusterUserKey` | If providing the cluster to a user other than yourself - enter the public SSH key in full format, e.g. `ssh-rsa 1234 user@mail`
-`ClusterUUID` | Enter a cluster unique ID - can be left as default setting
-`ClusterwareDepots` | Select a Gridware depot to install
-`ClusterwareToken` | Enter a Clusterware unique token - can be left as default setting
-`ComputeType` | Select the instance type for the deployed compute nodes
-`InstanceType` | Select the instance type for the Clusterware master node
-`NetworkCIDR` | Enter the IP address range of your workstation IP to limit access to the environment - leave default if unknown
-
-Click `Next` - this will take you to the confirmation screen, check the `IAM creation` box: 
+5. Enter a `stack name`, for example `ResearchCluster1`
+6. Select your desired AWS key pair from the list of available keys
+7. Enter your chosen `cluster name`, for example `research-cluster`
+8. Enter your desired `cluster username`, for example `barney`
+9. Enter your SSH public key contents (typically located at `~/.ssh/id_rsa.pub` for use with the `cluster user` account
+10. *Optional* Enter a new ClusterWare unique identifier if desired *(`uuidgen -v4` on a UNIX machine)*
+11. Select the ClusterWare GridWare depot to install
+12. *Optional* Enter a unique ClusterWare token or leave default
+13. Select the number of compute nodes you wish to deploy
+14. Select the flavour of the nodes within the ClusterWare environment 
+15. Enter a `NetworkCIDR` if you would like to restrict access to your environment for increased security
+16. Select the maximum bid per hour for each instance within the ClusterWare environment. View the [Spot Pricing Calculator](https://eu-west-1.console.aws.amazon.com/ec2spot/home?region=eu-west-1#) for more information on spot prices. We recommend leaving the bid at the default `0.15USD`
+17. Click `Next` - this will take you to the confirmation screen, check the `IAM creation` box: 
 
 [[images/AWS-IAM.png]]
 
 Then click `Next` again to begin creating your stack. Once complete - the `Outputs` tab will display the cluster login nodes public IP address. 
 
-##Deploying via AWS CLI tools
-1. Obtain the AWS CLI tools: http://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-set-up.html
-2. Note the location of the previously saved `stack.json` file
-3. From the command-line, run the following command - editing the settings - to begin deploying the stack
+##Access your environment
+1. Navigate to the CloudFormation console
+2. Select the created CloudFormation stack
+3. Select the `Output` tag to locate the master node public IP address
+4. SSH to the public IP address as either the `cluster username` and `cluster user key` provided, or for administrator access use the `laces` user and your AWS key.
 
-```bash
-stackfile=/home/testuser/stack.json
-aws cloudformation create-stack \
-    --stack-name cluster1 \
-    --on-failure ROLLBACK \
-    --capabilities CAPABILITY_IAM \
-    --template-body file:///$stackfile \
-    --parameters \
-      ParameterKey=ClusterName,ParameterValue="awscluster" \
-      ParameterKey=ClusterUUID,ParameterValue="11111111-2222-3333-444444444444" \
-      ParameterKey=ClusterwareToken,ParameterValue="1A0a1aaAA1aAAA/aaa1aAA==" \
-      ParameterKey=ClusterUser,ParameterValue="alces" \
-      ParameterKey=ClusterUserKey,ParameterValue="ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDZzUmsgywX4nsvpviq2aqnDX4kSgGF8nWjUMvD7KRV4uuOhtR56dgHwBSXne0PrR+KMmFt8ExH9valnZqYnL6sTG3vB8sFtdXrnXmx+1DjgqWc4Liq3RehJ589K1x8U6692Zoc9ecNZHd/I+r0SPUf2PGypFc4G28BPee/qdIuDDFSu4TWQv2E+f1mv14qRYQK9p7E+f+8UBJ2EBLmAwOeKV+uVGUtSZQvl8nTZDONzY88qHDHpjwu5zbk4l0pDXznNY3tO7A4TMnhoKr0I1Q0KX6I/S11Jq52pubfPlmq4Xdcefg0Ou0M7NXozhsgEhM5KYTs/qkNrMCXTPJLGSbL clouduser" \
-      ParameterKey=InstanceType,ParameterValue="t2.small" \
-      ParameterKey=AdminKey,ParameterValue="alces-aws" \
-      ParameterKey=ComputeType,ParameterValue="t2.large" \
-      ParameterKey=ClusterwareDepots,ParameterValue="chemistry" \
-      ParameterKey=NetworkCIDR,ParameterValue="0.0.0.0/0"
-```
-
-#Troubleshooting
-* *v1.0 template* - Upon stack deletion, VPC's can get stuck. If this occurs, navigate to the VPC console, and manually delete the VPCto resume stack deletion.
+##Destroying your environment
+1. Navigate to the CloudFormation console
+2. Select the created CloudFormation stack
+3. Choose `Delete Stack`
+4. All previously created resources are destroyed and cleaned up
