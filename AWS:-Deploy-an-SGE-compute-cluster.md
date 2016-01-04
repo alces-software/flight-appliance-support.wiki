@@ -16,7 +16,7 @@ The following steps will provide you with an Alces Clusterware SGE cluster compl
 6. Select your desired AWS key pair from the list of available keys
 7. Enter your chosen `cluster name`, for example `research-cluster`
 8. Enter your desired `cluster username`, for example `barney`
-9. Enter your SSH public key contents (typically located at `~/.ssh/id_rsa.pub` for use with the `cluster user` account
+9. Enter your SSH public key contents (typically located at `~/.ssh/id_rsa.pub`) for use with the `cluster user` account
 10. *Optional* Enter a new ClusterWare unique identifier if desired *(`uuidgen -v4` on a UNIX machine)*
 11. Select the ClusterWare GridWare depot to install
 12. *Optional* Enter a unique ClusterWare token or leave default
