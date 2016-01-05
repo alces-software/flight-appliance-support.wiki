@@ -1,6 +1,8 @@
 #Clusterware Deployment Methods
-##Deploy a Clusterware cluster using AWS
-* [Deploy a 5 node SGE compute cluster](https://github.com/alces-software/clusterware-deployment-methods/wiki/AWS:-Deploy-a-5-node-SGE-compute-cluster)
+Guides designed to create a simple research compute environment creation process using many popular public and private cloud platforms. 
 
-##Deploy a Clusterware cluster using Alces OpenStack
+##Amazon AWS deployment guides
+* [Deploy an SGE compute cluster](https://github.com/alces-software/clusterware-deployment-methods/wiki/AWS:-Deploy-an-SGE-compute-cluster)
+
+##Alces OpenStack deployment guides
 * [Deploy an SGE compute cluster](https://github.com/alces-software/clusterware-deployment-methods/wiki/OpenStack:-Deploy-a-Clusterware-SGE-compute-cluster)
