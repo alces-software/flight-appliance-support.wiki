@@ -10,7 +10,7 @@ The following steps will provide you with an Alces Clusterware SGE cluster compl
 ##Deploying via AWS web interface
 1. Navigate to the CloudFormation console
 2. Click `Create Stack`
-3. In the `Specify an Amazon S3 template URL` box, enter: `https://s3-eu-west-1.amazonaws.com/clusterware/cloudformation/1.1/clusterware-sge.json`
+3. Download the following CloudFormation template: `https://raw.githubusercontent.com/alces-software/clusterware-deployment-methods/master/aws-cloudformation/X-node-noroute53-spot.json` - then click `Upload Template` and use the `X-node-noroute53-spot.json` template. 
 4. Click `Next`
 5. Enter a `stack name`, for example `ResearchCluster1`
 6. Select your desired AWS key pair from the list of available keys
