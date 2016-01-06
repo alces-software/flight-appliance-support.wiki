@@ -18,7 +18,7 @@ The following steps will provide you with an Alces Clusterware SGE cluster compl
 8. Enter your desired `cluster username`, for example `barney`
 9. Enter your SSH public key contents (typically located at `~/.ssh/id_rsa.pub`) for use with the `cluster user` account
 10. *Optional* Enter a new ClusterWare unique identifier if desired *(`uuidgen -v4` on a UNIX machine)*
-11. Select the ClusterWare GridWare depot to install
+11. Select the ClusterWare GridWare depot to install, depots install a pack of applications e.g. `benchmark` installs popular benchmarking utilities
 12. *Optional* Enter a unique ClusterWare token or leave default
 13. Select the number of compute nodes you wish to deploy
 14. Select the flavour of the nodes within the ClusterWare environment 
