@@ -24,7 +24,8 @@ The following steps will provide you with an Alces Clusterware SGE cluster compl
 14. Select the flavour of the nodes within the ClusterWare environment 
 15. Enter a `NetworkCIDR` if you would like to restrict access to your environment for increased security
 16. Select the maximum bid per hour for each instance within the ClusterWare environment. View the [Spot Pricing Calculator](https://eu-west-1.console.aws.amazon.com/ec2spot/home?region=eu-west-1#) for more information on spot prices. We recommend leaving the bid at the default `0.15USD`
-17. On the `Tags` page - click `Next` again to begin creating your stack. Once complete - the `Outputs` tab will display the cluster login nodes public IP address. 
+17. Click `Next` to go to the `Tags` page.
+18. On the `Tags` page - click `Next` again to begin creating your stack. Once complete - the `Outputs` tab will display the cluster login nodes public IP address. 
 
 ##Access your environment
 1. Navigate to the CloudFormation console
