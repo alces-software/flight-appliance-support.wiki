@@ -17,15 +17,13 @@ The following steps will provide you with an Alces Clusterware SGE cluster compl
 7. Enter your chosen `cluster name`, for example `research-cluster`
 8. Enter your desired `cluster username`, for example `barney`. This is the cluster user account, used to run jobs etc.
 9. Enter your SSH public key contents (typically located at `~/.ssh/id_rsa.pub`) for use with the `cluster user` account.
-10. *Optional* Enter a new ClusterWare unique identifier if desired *(`uuidgen -v4` on a UNIX machine)*
-11. Select the ClusterWare GridWare depot to install, depots install a pack of applications e.g. `benchmark` installs popular benchmarking utilities
-12. *Optional* Enter a unique ClusterWare token or leave default
-13. Select the number of compute nodes you wish to deploy
-14. Select the flavour of the nodes within the ClusterWare environment 
-15. Enter a `NetworkCIDR` if you would like to restrict access to your environment for increased security
-16. Select the maximum bid per hour for each instance within the ClusterWare environment. View the [Spot Pricing Calculator](https://eu-west-1.console.aws.amazon.com/ec2spot/home?region=eu-west-1#) for more information on spot prices. We recommend leaving the bid at the default `0.15USD`
-17. Click `Next` to go to the `Tags` page.
-18. On the `Tags` page - click `Next` again to begin creating your stack. Once complete - the `Outputs` tab will display the cluster login nodes public IP address. 
+10. Select the ClusterWare GridWare depot to install, depots install a pack of applications e.g. `benchmark` installs popular benchmarking utilities
+11. Select the number of compute nodes you wish to deploy
+12. Select the flavour of the nodes within the ClusterWare environment 
+13. Enter a `NetworkCIDR` if you would like to restrict access to your environment for increased security
+14. Select the maximum bid per hour for each instance within the ClusterWare environment. View the [Spot Pricing Calculator](https://eu-west-1.console.aws.amazon.com/ec2spot/home?region=eu-west-1#) for more information on spot prices. We recommend leaving the bid at the default `0.15USD`
+15. Click `Next` to go to the `Tags` page.
+16. On the `Tags` page - click `Next` again to begin creating your stack. Once complete - the `Outputs` tab will display the cluster login nodes public IP address. 
 
 ##Access your environment
 1. Navigate to the CloudFormation console
