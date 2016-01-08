@@ -13,10 +13,10 @@ The following steps will provide you with an Alces Clusterware SGE cluster compl
 3. Download the following CloudFormation template: `https://raw.githubusercontent.com/alces-software/clusterware-deployment-methods/master/aws-cloudformation/X-node-noroute53-spot.json` - then click `Upload Template` and use the `X-node-noroute53-spot.json` template. 
 4. Click `Next`
 5. Enter a `stack name`, for example `ResearchCluster1`
-6. Select your desired AWS key pair from the list of available keys
+6. Select your desired AWS key pair from the list of available keys. This is used to access the cluster administrator account (`alces`)
 7. Enter your chosen `cluster name`, for example `research-cluster`
-8. Enter your desired `cluster username`, for example `barney`
-9. Enter your SSH public key contents (typically located at `~/.ssh/id_rsa.pub`) for use with the `cluster user` account
+8. Enter your desired `cluster username`, for example `barney`. This is the cluster user account, used to run jobs etc.
+9. Enter your SSH public key contents (typically located at `~/.ssh/id_rsa.pub`) for use with the `cluster user` account.
 10. *Optional* Enter a new ClusterWare unique identifier if desired *(`uuidgen -v4` on a UNIX machine)*
 11. Select the ClusterWare GridWare depot to install, depots install a pack of applications e.g. `benchmark` installs popular benchmarking utilities
 12. *Optional* Enter a unique ClusterWare token or leave default
