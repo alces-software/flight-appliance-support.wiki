@@ -2,7 +2,6 @@
 The following steps will provide you with an Alces Clusterware SGE cluster complete with Gridware applications and all required AWS networking services. The cluster is comprised of a single user accessible login node and SGE compute nodes, with customisable instance types.
 
 **Prerequisites**
-* An AWS account/user with permissions to create additional IAM users
 * EU-IRELAND region selected
 * AWS key pair previously uploaded
 * Appropriate IAM permissions (primary user preferable)
