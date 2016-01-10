@@ -19,7 +19,7 @@ The following steps will provide you with an Alces Clusterware SGE cluster compl
 9. Enter your SSH public key contents (typically located at `~/.ssh/id_rsa.pub`) for use with the `cluster user` account.
 10. Select the ClusterWare GridWare depot to install, depots install a pack of applications e.g. `benchmark` installs popular benchmarking utilities
 11. Select the number of compute nodes you wish to deploy
-12. Select the flavour of the nodes within the ClusterWare environment 
+12. Select the instance type to deploy (`small` or `large`). Small nodes each have 2 nodes and 3.75GB memory, large nodes each have 16 cores and 30GB memory.
 13. Enter a `NetworkCIDR` if you would like to restrict access to your environment for increased security
 14. Select the maximum bid per hour for each instance within the ClusterWare environment. View the [Spot Pricing Calculator](https://eu-west-1.console.aws.amazon.com/ec2spot/home?region=eu-west-1#) for more information on spot prices. We recommend leaving the bid at the default `0.15USD`
 15. Click `Next` to go to the `Tags` page.
