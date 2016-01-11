@@ -26,7 +26,7 @@ The following steps will provide you with an Alces Clusterware SGE cluster compl
 1. Navigate to the CloudFormation console
 2. Select the created CloudFormation stack
 3. Select the `Output` tag to locate the master node public IP address
-4. SSH to the public IP address as the `alces` administrator account - together with your previously selected AWS key. E.g. `ssh alces-cluster@50.0.0.50`
+4. SSH to the public IP address as the `alces` administrator account - together with your previously selected AWS key. E.g. `ssh alces@50.0.0.50`
 
 ##Destroying your environment
 1. Navigate to the CloudFormation console
