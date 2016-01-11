@@ -12,7 +12,7 @@ The following steps will provide you with an Alces Clusterware SGE cluster compl
 3. Download the following CloudFormation template: `https://raw.githubusercontent.com/alces-software/clusterware-deployment-methods/master/aws-cloudformation/3-node-cluster.json` - then click `Upload Template` and use the `3-node-cluster.json` template. 
 4. Click `Next`
 5. Enter a `stack name`, for example `ResearchCluster1`
-6. Select your desired AWS key pair from the list of available keys. This is used to access the cluster administrator account (`alces`)
+6. Select your desired AWS key pair from the list of available keys. This is used to access the cluster administrator account (`alces`). If no AWS key pair is selected - the cluster will fail to create.
 7. Enter your chosen `cluster name`, for example `research-cluster`
 8. Select the ClusterWare GridWare depot to install, depots install a pack of applications e.g. `benchmark` installs popular benchmarking utilities
 9. Select the instance type to deploy (`small` or `large`). Small nodes each have 2 nodes and 3.75GB memory, large nodes each have 16 cores and 30GB memory.
