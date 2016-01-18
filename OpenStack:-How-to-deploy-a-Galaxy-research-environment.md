@@ -10,6 +10,20 @@ The following guide will:
 * OpenStack key pair created
 * Alces Galaxy image available in environment
 
+#*Optional* Add Alces Galaxy image to environment
+To add the latest Alces Galaxy image to your OpenStack environment, if not already available - navigate to the Horizon dashboard, then select the `Project -> Compute-> Images` tab and select the `Create Image` button to begin adding an Alces Galaxy image. 
+
+Enter the following information, leave all other fields blank unless specified below: 
+
+* **Name**: `Galaxy CentOS 7`
+* **Description**: `Alces Galaxy for CentOS 7 v1.0.0`
+* **Image Location**: `https://s3-eu-west-1.amazonaws.com/images.alces-software.com/imageware/openstack/galaxy/centos7-galaxy-1.0.0.qcow2`
+* **Architecture**: `x86_64`
+* **Minimum Disk (GB)**: `1`
+* **Public**: `Yes`
+
+Click `Create Image` to begin queuing image creation.  
+
 #Deploying a Galaxy research environment
 To begin - from the Horizon dashboard, navigate to the `Project -> Compute -> Instances` tab, then select the `Launch Instance` button to begin launching the Galaxy instance. 
 
