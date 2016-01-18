@@ -26,7 +26,7 @@ The following steps will provide you with an Alces Clusterware SGE cluster compl
 3. Select the `Output` tag to locate the master node public IP address
 4. SSH to the public IP address as the `alces` administrator account - together with your previously selected AWS key. E.g. `ssh alces@50.0.0.50`
 
-##Using your cluster
+##Using your environment
 1. [Running storage benchmarks on your cluster](https://github.com/alces-software/clusterware/wiki/Running-storage-benchmarks)
 
 ##Destroying your environment
