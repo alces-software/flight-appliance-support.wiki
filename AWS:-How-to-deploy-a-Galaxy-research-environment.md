@@ -59,5 +59,7 @@ Once the configuration is complete - gain access information for the Galaxy envi
 ```
 
 #What's next? 
-Read up on using your Galaxy environment
+Read up on using your Galaxy environment: 
+
+* https://wiki.galaxyproject.org/
 
