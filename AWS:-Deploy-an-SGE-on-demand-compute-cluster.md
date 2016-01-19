@@ -28,6 +28,9 @@ The following steps will provide you with an Alces Clusterware SGE cluster compl
 
 ##Using your environment
 1. [Running storage benchmarks on your cluster](https://github.com/alces-software/clusterware/wiki/Running-storage-benchmarks)
+2. [Run an MPI job](https://github.com/alces-software/clusterware/wiki/Running-an-MPI-job)
+3. [Run an interactive application](https://github.com/alces-software/clusterware/wiki/Running-an-interactive-application)
+4. [Run a graphical application](https://github.com/alces-software/clusterware/wiki/Running-a-graphical-application)
 
 ##Destroying your environment
 1. Navigate to the CloudFormation console
