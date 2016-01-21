@@ -29,10 +29,10 @@ The following steps will provide you with an Alces Clusterware SGE cluster compl
 4. SSH to the public IP address as the `alces` administrator account - together with your previously selected AWS key. E.g. `ssh alces@50.0.0.50`
 
 ##Using your environment
-1. [Running storage benchmarks on your cluster](https://github.com/alces-software/clusterware/wiki/Running-storage-benchmarks)
-2. [Run an MPI job](https://github.com/alces-software/clusterware/wiki/Running-an-MPI-job)
-3. [Run an interactive application](https://github.com/alces-software/clusterware/wiki/Running-an-interactive-application)
-4. [Run a graphical application](https://github.com/alces-software/clusterware/wiki/Running-a-graphical-application)
+1. [Run an interactive application](https://github.com/alces-software/clusterware/wiki/Running-an-interactive-application)
+2. [Run a graphical application](https://github.com/alces-software/clusterware/wiki/Running-a-graphical-application)
+3. [Run an MPI job](https://github.com/alces-software/clusterware/wiki/Running-an-MPI-job)
+4. [Running storage benchmarks on your cluster](https://github.com/alces-software/clusterware/wiki/Running-storage-benchmarks)
 
 ##Destroying your environment
 1. Navigate to the CloudFormation console
