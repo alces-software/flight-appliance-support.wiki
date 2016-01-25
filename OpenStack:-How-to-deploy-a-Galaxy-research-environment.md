@@ -25,23 +25,21 @@ Enter the following information, leave all other fields blank unless specified b
 Click `Create Image` to begin queuing image creation.  
 
 #Deploying a Galaxy research environment
-To begin - from the Horizon dashboard, navigate to the `Project -> Compute -> Instances` tab, then select the `Launch Instance` button to begin launching the Galaxy instance. 
+To begin - from the Horizon dashboard, navigate to the `Project -> Orchestration -> Stacks` tab, then select the `Launch Stack` button to begin launching the Galaxy research compute environment. 
 
-1. **Details tab**
-  * Leave settings default unless specified below
-  * `Instance Name`: `login1-galaxy`, or user preference
-  * `Flavor`: Select a flavour type for your Galaxy instance
-  * `Instance Count`: 1
-  * `Instance Boot Source`: `Boot from image->"Galaxy CentOS 7"`
-2. **Access & Security tab**
-  * `Key Pair`: Select your OpenStack keypair
-  * `Security Groups`: Default
-3. **Networking tab**
-  * Selected networks: `internal`
-4. **Post-Creation tab**
-  * `Customization script source`: Direct input. Obtain user data example from `https://raw.githubusercontent.com/alces-software/imageware/1.0/support/userdata-examples/openstack/galaxy/login?token=AKD0RnOyZ5g1sENlKSla2DmobwXJm5oUks5Wpiw5wA%3D%3D`
+1. **Step 1 - Select a template**
+  * **Template source**: select choose from URL, enter the following URL: https://raw.githubusercontent.com/alces-software/clusterware-deployment-methods/1.0/openstack-heat/galaxy/single-node.yaml
+  * Click `Next`
+2. **Step 2 - Launch Stack** - leave settings default unless specified below
+  * **Stack name**: Enter a name for the stack, this will define the cluster name
+  * **Roleback On Failure**: Enabled
+  * **Password for user**: Enter your OpenStack user password
+  * **Administrator user key pair**: Select your OpenStack keypair to use, this is used for access to the Galaxy instance via SSH
+  * **Galaxy Image**: Select the Alces Galaxy image to use from the available Glance images
+  * **Galaxy instance type**: Select the flavour to deploy, this sets the number of CPUs, amount of memory and instance storage capacity
+  * Click the `Launch` button
 
-Once finished, click the `Launch` button to deploy the Galaxy instance. Assign a floating-IP to the instance to enable SSH access. 
+Once the stack has created, the `Outputs` tab will display the Galaxy instances public IP address. 
 
 SSH to the Galaxy instance using the `alces` user, together with the OpenStack key selected on instance creation. The Galaxy configuration stage can take a few minutes to complete depending on the instance type chosen - view the progress with: 
 
