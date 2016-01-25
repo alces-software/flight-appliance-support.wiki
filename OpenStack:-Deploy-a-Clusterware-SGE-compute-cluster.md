@@ -8,7 +8,7 @@ The following steps will provide you with an Alces Clusterware SGE cluster compl
 The following Heat template file is used in both deployment methods, download the below heat file to your workstation: 
 
 ```
-https://raw.githubusercontent.com/alces-software/clusterware-deployment-methods/master/openstack-heat/openstack-cluster.yaml
+https://github.com/alces-software/clusterware-deployment-methods/blob/1.0/openstack-heat/clusterware/X-node-cluster.yaml
 ```
 
 ##Deploying via OpenStack web interface
@@ -35,7 +35,7 @@ Once authenticated to Keystone - run the following command, customising any user
 
 ```bash
 heat stack-create \
-  -u https://raw.githubusercontent.com/alces-software/clusterware-deployment-methods/master/openstack-heat/openstack-cluster.yaml \
+  -u https://github.com/alces-software/clusterware-deployment-methods/blob/1.0/openstack-heat/clusterware/X-node-cluster.yaml \
   -t 60 \
   --enable-rollback \
   -P cluster_name=hpc1,cluster_user=alces-cluster,cluster_user_key="ssh-rsa 1234 user@local",admin_key=alces,cluster_type=clusterware-el6,compute_number=3,compute_flavour=m1.small \
