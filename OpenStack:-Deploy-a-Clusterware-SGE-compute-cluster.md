@@ -8,7 +8,7 @@ The following steps will provide you with an Alces Clusterware SGE cluster compl
 The following Heat template file is used in both deployment methods, download the below heat file to your workstation: 
 
 ```
-https://github.com/alces-software/clusterware-deployment-methods/blob/1.0/openstack-heat/clusterware/X-node-cluster.yaml
+https://github.com/alces-software/clusterware-deployment-methods/blob/1.0/openstack-heat/hpc/X-node-cluster.yaml
 ```
 
 ##Deploying via OpenStack web interface
